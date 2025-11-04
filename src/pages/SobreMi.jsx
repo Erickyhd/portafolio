@@ -6,7 +6,7 @@ import { BsLinkedin } from "react-icons/bs";
 import { toast, Toaster } from "react-hot-toast";
 import { AiOutlineWhatsApp, AiFillGithub } from "react-icons/ai";
 import Estudios from "./Estudios";
-import Modal from "../../../Appcrud/src/Componentes/Modal";
+
 
 function SobreMi() {
   const [visible, setVisible] = useState(false);

@@ -1,11 +1,13 @@
 import { useAuth } from "../context/Authcontext";
 import { BsCloudDownloadFill } from "react-icons/bs";
+import robocom from "../img/robocom.png"
+import ancosur from "../img/ancosur.png";
 import foto from "../img/fondo-dev.webp";
 import bienestar from "../img/bienestar.webp";
 import ian from "../img/ian.webp";
 import solintels from "../img/solintels.webp";
 import CompProyectos from "../components/CompProyectos";
-import cv from "../context/cv.pdf"
+import cv from "../context/CV-Huaman-Diego-Erick-Yerson.pdf";
 function Proyectos() {
   const { color } = useAuth();
   return (
@@ -50,7 +52,7 @@ function Proyectos() {
             "Diseñé e una página web que apoye al área administrativa en las capacitaciones a los trabajadores de la mina Andaychagua"
           }
           tecnologias={"GoogleSites"}
-          imagen={foto}
+          imagen={robocom}
         />
         <CompProyectos
           empresa="SolintELS"
@@ -78,13 +80,13 @@ function Proyectos() {
           imagen={ian}
         />
         <CompProyectos
-          empresa="KAZONA"
-          fecha="Mar - May 2025"
+          empresa="ANCOSUR"
+          fecha="Jun - May 2025"
           descripcion={
-            "Diseñé e implementé un sistema web que ayuden al control de stock y ventas de los sus platos de comida."
+            "Diseñé e implementacion de nuevos modulos para el software de la empresa ANCOSUR"
           }
-          tecnologias={"PostgreSQL, Express, NodeJS, HTML, React, Tailwindcss, GitHub, CSS"}
-          imagen={foto}
+          tecnologias={"MySQL, NodeJS, React, Tailwindcss, GitHub, Nextjs, Laravel, SCRUM, Wordpress"}
+          imagen={ancosur}
         />
       </div>
       <section className="backdrop-blur-md bg-white/40 p-2 m-4 rounded-lg shadow-lg text-black flex flex-col items-center italic text-2xl transition-all duration-1000 ease-out group relative">
